@@ -1,0 +1,160 @@
+.contact-container {
+  display: flex;
+  justify-content: space-between;
+  padding: 50px;
+  background-color: #ffffff;
+  border-radius: 8px;
+}
+
+.contact-left, .contact-right {
+  width: 80%;
+}
+
+.contact-right {
+  position: relative;
+}
+
+.contact-logo {
+  position: absolute;
+  top: 10px;
+  right: 0;
+  width: 550px;
+  transition: transform 0.3s ease;
+}
+.contact-logo:hover {
+  animation: logoAnimation 0.8s ease-in-out;
+}
+.mn2 {
+  padding: 70px ;
+  font-size: 28px;
+  font-weight: 700;
+  font-size: 35px;
+  text-align: center;
+  margin-bottom: 20px;
+  padding: 10px;
+  background-color: #ffffff; /* Fond léger pour le titre */
+  border-radius: 8px; /* Bords arrondis */
+  color: #4b4b4b;
+  text-shadow: 2px 2px 4px rgb(108, 108, 108);
+}
+
+
+.input-firstname, .input-lastname, .input-email, .input-phone {
+  display: flex;
+  align-items: center;
+  margin-bottom: 17px;
+  width: 600px;
+  height: 30px;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background-color: #fff;
+  transition: all 0.3s ease;
+}
+
+.input-firstname input, .input-lastname input,
+.input-email input, .input-phone input {
+  border: none;
+  padding: 8px;
+  width: 100%;
+  font-size: 14px;
+  color: #333;
+  outline: none;
+}
+
+.form-textarea {
+  margin-bottom: 20px;
+}
+
+textarea {
+  width: 100%;
+  padding: 10px;
+  font-size: 14px;
+  color: #333;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  outline: none;
+  background-color: #fff;
+  height: 100px;
+}
+
+ 
+
+.form-submit {
+  background-color: #4b4b4b;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px;
+  overflow: hidden; /* Nécessaire pour l'effet de vague */
+  position: relative;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.form-submit i {
+  margin-right: 8px;
+}
+
+.form-submit:hover {
+  background-color: #282727;
+  transform: scale(1.05);
+}
+
+.form-submit:active {
+  animation: buttonBounceRotate 0.6s ease-out; /* Animation combinée de rebond et rotation */
+}
+
+.contact-container i {
+  color: #d32f2f;
+}
+
+/* Effet de vague */
+.form-submit::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  transition: width 0.5s ease, height 0.5s ease, opacity 0.5s ease;
+  z-index: 0;
+}
+
+.form-submit:active::before {
+  width: 200px;
+  height: 200px;
+  opacity: 0;
+}
+
+/* Animation combinée : rebond + rotation */
+@keyframes buttonBounceRotate {
+  0% {
+    transform: scale(1) rotate(0deg);
+  }
+  50% {
+    transform: scale(1.1) rotate(180deg);
+  }
+  100% {
+    transform: scale(1) rotate(360deg);
+  }
+}
+@keyframes logoAnimation {
+  0% {
+    transform: scale(1) rotate(0deg);
+  }
+  50% {
+    transform: scale(1.1) rotate(15deg);
+  }
+  100% {
+    transform: scale(1) rotate(0deg);
+  }
+}

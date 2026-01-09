@@ -1,0 +1,129 @@
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px;  
+    background-color: #fff; 
+  
+     
+}  
+.span-text {
+  color: #4b4b4b; /* Vous pouvez remplacer 'blue' par n'importe quelle couleur ou code hexadécimal */
+}
+
+.header-flag {
+  width: 230px;  
+  height: 80px;
+}
+.header-logo{
+  width: 150px; 
+  height: 90px;
+}
+
+.header-center {
+  flex: 1;
+  text-align: center;
+}
+
+.header-title {
+  font-size: 20px;  
+  font-weight: bold;
+}
+/* Header.css */
+
+.header-title {
+    font-family: 'Tajawal', sans-serif; 
+    font-size: 30px;  
+    font-weight: 700;  
+    direction: rtl;  
+    color: #d32f2f;
+  }
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #4b4b4b;
+  padding: 19px 20px;
+  border-radius: 18px;
+}
+
+.navbar-left {
+    margin-right: auto;  
+}
+
+.navbar-home {
+    color: #fff;
+    font-size: 18px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 5px;  
+}
+
+.navbar-home:hover {
+    color: #d32f2f;
+}
+
+ 
+.navbar-list {
+  display: flex;
+  align-items: center;  
+  justify-content: flex-end;  
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 15px;  
+  position: relative;  
+  cursor: pointer;
+}
+
+.navbar-item {
+  color: #fff;
+  font-size: 18px;
+  text-decoration: none;
+  padding: 10px 20px;
+  transition: background-color 0.3s ease;
+  border-radius: 5px;
+  white-space: nowrap;  
+  position: relative;   
+}
+
+.navbar-item:hover {
+  background-color: #d32f2f;
+}
+
+ 
+.dropdown-menu {
+  position: absolute;
+  top: 100%;  
+  left: -7px;
+  background-color: #fff;
+  border: 1px solid #d32f2f;
+  border-radius: 5px;
+  padding: 10px 0;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  min-width: 200px;  
+  display: none;  
+}
+
+.navbar-item:hover .dropdown-menu {
+  display: block;  
+}
+
+ 
+.dropdown-item {
+  color: #4b4b4b;
+  font-size: 16px;
+  text-decoration: none;
+  padding: 8px 16px;
+  display: block;
+  transition: background-color 0.3s ease;
+}
+
+.dropdown-item:hover {
+  background-color: #d32f2f;
+  color: #fff;
+}
+ 

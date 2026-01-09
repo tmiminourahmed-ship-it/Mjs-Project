@@ -1,0 +1,202 @@
+/* Style pour le titre */
+.inve {
+    font-size: 2rem;
+    color: #6D2323;
+    text-align: center;
+    margin-bottom: 20px;
+    padding: 10px;
+    text-shadow: 2px 2px 4px rgb(108, 108, 108);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Style pour les lignes du formulaire */
+.form-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+/* Style pour les groupes de champs */
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #A31D1D;
+}
+
+/* Style pour les inputs */
+.form-input {
+    padding: 10px;
+    border: 1px solid #E5D0AC;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+}
+
+.form-input:focus {
+    border-color: #A31D1D;
+    outline: none;
+    box-shadow: 0 0 5px rgba(163, 29, 29, 0.5);
+}
+
+/* Conteneur pour les informations utilisateur */
+.user-info-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px; /* Espacement entre les éléments */
+    margin-bottom: 20px; /* Espacement en dessous du conteneur */
+    padding: 15px; /* Espacement intérieur */
+    border: 2px solid #A31D1D; /* Bordure rouge foncé */
+    border-radius: 10px; /* Coins arrondis */
+    background-color: #f9f9f9; /* Fond légèrement gris */
+}
+
+/* Style pour chaque élément d'information utilisateur */
+.user-info-item {
+    display: flex;
+    align-items: center; /* Alignement vertical */
+    gap: 10px; /* Espacement entre le label et la valeur */
+}
+
+/* Style pour les labels des champs utilisateur */
+.field-label {
+    font-weight: bold;
+    color: #A31D1D; /* Couleur rouge foncé */
+    font-size: 16px; /* Taille de police */
+}
+
+/* Style pour les valeurs des champs utilisateur */
+.field-value {
+    color: #000000; /* Couleur noire */
+    font-size: 16px; /* Taille de police */
+}
+
+/* Style pour la grille de téléchargement de fichiers */
+.pdf-grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 colonnes */
+    gap: 20px; /* Espacement entre les éléments */
+    margin-bottom: 20px; /* Espacement en dessous de la grille */
+}
+
+/* Style pour chaque élément de la grille */
+.pdf-grid-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centrer horizontalement */
+    border: 2px solid #A31D1D; /* Bordure rouge foncé */
+    border-radius: 10px; /* Coins arrondis */
+    padding: 15px; /* Espacement intérieur */
+    background-color: #f9f9f9; /* Fond légèrement gris */
+}
+
+/* Style pour le titre au-dessus de l'icône */
+.file-upload-title1 {
+    color: #000000; /* Couleur noire */
+    font-size: 20px; /* Taille de police */
+    direction: rtl; /* Direction du texte pour l'arabe */
+    margin-right: 20px; /* Espacement à droite */
+}
+
+/* Style pour le conteneur de l'icône de téléchargement */
+.file-upload-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centrer horizontalement */
+    gap: 10px; /* Espacement entre l'icône et le nom du fichier */
+    cursor: pointer; /* Curseur pointer pour indiquer l'interaction */
+}
+
+/* Style pour l'icône de téléchargement */
+.upload-icon {
+    width: 70px; /* Largeur de l'icône */
+    height: 70px; /* Hauteur de l'icône */
+    cursor: pointer; /* Curseur pointer */
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease, opacity 0.3s ease, box-shadow 0.2s ease-in-out;
+    border-radius: 50%; /* Forme ronde */
+    background-color: #007BFF; /* Couleur de fond bleue */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15); /* Ombre douce */
+    border: none;
+    color: #fff; /* Couleur du texte blanc */
+    font-size: 30px; /* Taille de l'icône */
+    font-weight: bold; /* Texte en gras */
+    opacity: 0.9; /* Légère transparence */
+    transform: scale(1); /* État initial */
+    animation: pulse 1.5s ease-in-out infinite; /* Animation de pulsation */
+}
+
+/* Effet au survol de l'icône */
+.upload-icon:hover {
+    transform: scale(1.15); /* Agrandir légèrement */
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.25); /* Ombre plus prononcée */
+    background-color: #0056b3; /* Couleur de fond plus foncée */
+    opacity: 1; /* Enlever la transparence */
+}
+
+/* Effet lors du clic sur l'icône */
+.upload-icon:active {
+    transform: scale(0.98); /* Réduire légèrement */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15); /* Ombre réduite */
+    background-color: #004085; /* Couleur de fond encore plus foncée */
+}
+
+/* Animation de pulsation */
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+        opacity: 0.9;
+    }
+    50% {
+        transform: scale(1.1);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 0.9;
+    }
+}
+
+/* Cacher l'input de fichier natif */
+.file-input {
+    display: none;
+}
+
+/* Style pour le nom du fichier */
+.file-name {
+    font-size: 14px; /* Taille de police */
+    color: #000000; /* Couleur noire */
+    margin-top: 5px; /* Espacement au-dessus du nom du fichier */
+}
+
+/* Style pour le bouton de soumission */
+.submit-button-container {
+    display: flex;
+    justify-content: center; /* Centrer horizontalement */
+    margin-top: 20px; /* Espacement au-dessus du bouton */
+}
+
+.submit-button {
+    padding: 10px 20px; /* Espacement intérieur */
+    background-color: #A31D1D; /* Couleur de fond rouge foncé */
+    color: #fff; /* Couleur du texte blanc */
+    border: none;
+    border-radius: 5px; /* Coins arrondis */
+    font-size: 16px; /* Taille de police */
+    cursor: pointer; /* Curseur pointer */
+    transition: background-color 0.3s ease; /* Transition fluide */
+}
+
+.submit-button:hover {
+    background-color: #8a1717; /* Couleur de fond plus foncée au survol */
+}
